@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Hero } from '@/components/hero/Hero';
 import { ProjectShowcase } from '@/components/projects/ProjectShowcase';
 import { About } from '@/components/sections/About';
+import { Approach } from '@/components/sections/Approach';
 import { Contact } from '@/components/sections/Contact';
 import { Credentials } from '@/components/sections/Credentials';
 import { Experience } from '@/components/sections/Experience';
@@ -17,6 +18,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <About />
+        <Approach />
         <ProjectShowcase />
         <Research />
         <Experience />

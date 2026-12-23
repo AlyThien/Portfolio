@@ -3,13 +3,13 @@ export const site = {
   name: 'Lê Trần Đức Thiện',
   shortName: 'Đức Thiện',
   handle: 'AlyThien',
-  title: 'AI and web developer',
-  headline: 'I build AI that reads Vietnamese, and web apps people can use.',
+  title: 'Business and product analyst',
+  headline: 'I find out what people need, then turn it into a product a team can build.',
   description:
-    'Lê Trần Đức Thiện is a final-year information technology student at UIT, Ho Chi Minh City, and first author of a paper accepted at KSE 2026. He builds Vietnamese language datasets, machine learning tools and web apps.',
+    'Lê Trần Đức Thiện is a final-year information technology student at UIT, Ho Chi Minh City, and first author of a paper accepted at KSE 2026. He works on business analysis, product and delivery: user research, requirements, prototypes and team plans, with the technical skills to follow them through.',
   location: 'Ho Chi Minh City, Vietnam',
   /** For example 'Open to internships from March'. Leave null to hide it. */
-  availability: 'Open to internship and fresher roles' as string | null,
+  availability: 'Open to internship and fresher roles in business analysis, product ownership and project management' as string | null,
   email: 'letranducthien@gmail.com',
   github: 'https://github.com/AlyThien',
   linkedin: 'https://www.linkedin.com/in/aly-thiện-a6933729b',
@@ -22,6 +22,7 @@ export const site = {
 export const navigation = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
+  { id: 'approach', label: 'Approach' },
   { id: 'projects', label: 'Projects' },
   { id: 'research', label: 'Research' },
   { id: 'experience', label: 'Experience' },
@@ -31,23 +32,23 @@ export const navigation = [
 
 export const about = {
   statement:
-    'I study information technology at UIT in Ho Chi Minh City. Half of my work teaches models to read Vietnamese the way people really write it. The other half is the web apps those people touch. In both, I publish the weak numbers next to the good ones.',
+    'I study information technology at UIT in Ho Chi Minh City, and I like the part before the code: asking what people need, and writing it down so a team can build it. I can read the code and the data too, so the plan stays close to what is possible.',
   notes: [
     {
       title: 'Where I come from',
-      body: 'The Faculty of Information Science and Engineering at the University of Information Technology, part of Vietnam National University Ho Chi Minh City. I introduce myself as a JP–VN programmer, and my GitHub profile greets you in both English and Japanese.',
+      body: 'The Faculty of Information Science and Engineering at the University of Information Technology, part of Vietnam National University Ho Chi Minh City. I have led its admissions consulting team since 2023, explaining technical programmes to students and parents in plain language.',
     },
     {
       title: 'What holds my attention',
-      body: 'Language models for Vietnamese, the messy work of labelling data well, and interfaces that explain themselves without a manual.',
+      body: 'The gap between what people ask for and what they need. I look for it in surveys, in user journeys and in messy data.',
     },
     {
       title: 'Where I am heading',
-      body: 'A first role in data and AI, software or business analysis. I am also interested in bridge engineering (BrSE), the role that connects Japanese clients with Vietnamese development teams, and I hold JLPT N3.',
+      body: 'A first role as a business analyst, product owner or project manager. I am also interested in bridge engineering (BrSE), the role that connects Japanese clients with Vietnamese development teams, and I hold JLPT N3.',
     },
     {
       title: 'What you can expect from me',
-      body: 'Honest status. My dataset splits annotator agreement into two scores instead of quoting one. My furniture store README lists the product filter at 0% done, because it was.',
+      body: 'Honest status. My dataset splits annotator agreement into two scores instead of quoting one. My furniture store tracks 17 requirements and lists the product filter at 0% done, because it was.',
     },
   ],
 };

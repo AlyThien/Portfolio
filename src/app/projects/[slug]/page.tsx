@@ -4,6 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { ViewTransition } from 'react';
+import { DataTable } from '@/components/projects/DataTable';
 import { ProjectLinks } from '@/components/projects/ProjectLinks';
 import { ProjectVisual } from '@/components/projects/ProjectVisual';
 import { Footer } from '@/components/sections/Footer';
@@ -56,16 +57,23 @@ export default async function ProjectPage({ params }: Props) {
               <div><dt className="font-semibold">My role</dt><dd className="mt-1 text-soft"><Text>{project.role}</Text></dd></div>
               <div><dt className="font-semibold">Year</dt><dd className="mt-1 text-soft">{project.year}</dd></div>
               <div><dt className="font-semibold">Field</dt><dd className="mt-1 text-soft">{project.categories.join(', ')}</dd></div>
-              <div><dt className="font-semibold">Built with</dt><dd className="mt-1 text-soft">{project.stack.join(', ')}</dd></div>
+              <div><dt className="font-semibold">Tools and methods</dt><dd className="mt-1 text-soft">{project.stack.join(', ')}</dd></div>
               <div><dt className="sr-only">Links</dt><dd><ProjectLinks project={project} /></dd></div>
             </dl>
-            <div className="grid max-w-[46rem] gap-14 text-lg leading-relaxed">
+            <div className="grid max-w-[46rem] min-w-0 grid-cols-[minmax(0,1fr)] gap-14 text-lg leading-relaxed">
               <section><h2 className="subheading">The problem</h2><p className="mt-4 text-soft">{project.problem}</p></section>
-              <section><h2 className="subheading">How it works</h2><p className="mt-4 text-soft">{project.approach}</p></section>
+              <section><h2 className="subheading">Approach</h2><p className="mt-4 text-soft">{project.approach}</p></section>
               <section>
-                <h2 className="subheading">What it does</h2>
+                <h2 className="subheading">Scope</h2>
                 <ul className="mt-4 grid list-disc gap-2 pl-5 text-soft">{project.features.map((item) => <li key={item}>{item}</li>)}</ul>
               </section>
+              {project.stories && (
+                <section>
+                  <h2 className="subheading">User stories</h2>
+                  <ul className="mt-4 grid gap-4 text-soft">{project.stories.map((story) => <li key={story}>{story}</li>)}</ul>
+                </section>
+              )}
+              {project.table && <DataTable {...project.table} />}
               <section><h2 className="subheading">What is unfinished or weak</h2><p className="mt-4 text-soft">{project.limits}</p></section>
             </div>
           </div>

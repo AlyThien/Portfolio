@@ -1,6 +1,6 @@
 # Lê Trần Đức Thiện, portfolio
 
-My portfolio: Vietnamese NLP research, machine learning tools and web apps.
+My portfolio: business analysis, product and delivery work, backed by research and code.
 The page gets darker as you scroll, like cloth dipped in indigo (藍).
 
 Built with Next.js 16, React 19, TypeScript, Tailwind CSS 4, Motion, Lenis and three.js.
@@ -21,6 +21,7 @@ All text lives in `src/data`:
 | File | Holds |
 |---|---|
 | `site.ts` | Name, contact links, availability, about text |
+| `approach.ts` | How I work, and analysis coursework without a repository |
 | `projects.ts` | Projects and case studies |
 | `research.ts` | The paper, sample comments, model results |
 | `experience.ts` | Work, education, certificates |

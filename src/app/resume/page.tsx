@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Text } from '@/components/ui/Text';
+import { casework } from '@/data/approach';
 import { certifications, education, jobs } from '@/data/experience';
 import { projects } from '@/data/projects';
 import { paper } from '@/data/research';
@@ -67,6 +68,16 @@ export default function ResumePage() {
               <p className="mt-1">{paper.role} {paper.benchmark}</p>
               <p className="mt-1 text-soft">{paper.status}</p>
             </div>
+          </Block>
+
+          <Block title="Analysis">
+            {casework.map((item) => (
+              <div key={item.name} className="break-inside-avoid">
+                <h3 className="font-semibold">{item.name}, {item.year}</h3>
+                <p className="mt-1 text-soft">{item.role}</p>
+                <p className="mt-1">{item.summary} Graded {item.result}.</p>
+              </div>
+            ))}
           </Block>
 
           <Block title="Projects">

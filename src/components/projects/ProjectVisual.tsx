@@ -65,6 +65,34 @@ function Matrix() {
   );
 }
 
+const wishes = [
+  { label: 'Save past readings', count: 53 },
+  { label: 'Get further advice', count: 52 },
+  { label: 'Book on the site', count: 47 },
+  { label: 'Readings by topic', count: 42 },
+  { label: 'Reminders', count: 32 },
+];
+const ANSWERS = 80;
+
+function Survey() {
+  return (
+    <div className="flex h-full flex-col gap-[2cqw] bg-[#122a57] p-[5cqw] text-[#eef4fa]">
+      <p className="text-[clamp(1rem,3.6cqw,1.7rem)] leading-tight font-semibold">What {ANSWERS} people asked for</p>
+      <ul className="grid flex-1 content-around">
+        {wishes.map(({ label, count }) => (
+          <li key={label} className="grid grid-cols-[34%_1fr] items-center gap-[2cqw] text-[clamp(0.75rem,2.6cqw,1.25rem)] leading-tight">
+            <span>{label}</span>
+            <span className="flex items-center gap-[1.5cqw] font-semibold tabular-nums">
+              <span className="h-[clamp(0.7rem,4cqw,2.2rem)] rounded-r bg-[#e2b868]" style={{ width: `${(count / ANSWERS) * 100}%` }} />
+              {count}
+            </span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
 export function ProjectVisual({ visual, sizes, priority = false, isWide = false }: { visual: Visual; sizes: string; priority?: boolean; isWide?: boolean }) {
   return (
     <div className={`@container relative aspect-[16/10] w-full overflow-hidden rounded-2xl bg-[#122a57] ${isWide && visual.kind !== 'image' ? 'lg:aspect-[21/9]' : ''}`}>
@@ -73,6 +101,7 @@ export function ProjectVisual({ visual, sizes, priority = false, isWide = false 
       )}
       {visual.kind === 'annotation' && <Annotation />}
       {visual.kind === 'matrix' && <Matrix />}
+      {visual.kind === 'survey' && <Survey />}
     </div>
   );
 }

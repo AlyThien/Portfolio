@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { useEffect, useState } from 'react';
 import { GlassTabs } from '@/components/ui/GlassTabs';
 import { categories, projects, type Category } from '@/data/projects';
+import { Casework } from './Casework';
 import { ProjectCard } from './ProjectCard';
 
 type Filter = Category | 'All';
@@ -37,7 +38,7 @@ export function ProjectShowcase() {
       <div className="wrap">
         <h2 id="projects-title" className="display heading max-w-[14ch]">Work you can open and check</h2>
         <p className="mt-6 max-w-[52ch] text-lg leading-relaxed text-soft">
-          Every project links to its code. Each case study also says what is unfinished.
+          Each case study starts with the problem, links to the source and says what is unfinished.
         </p>
         <div className="mt-10">
           <GlassTabs label="Filter projects by field" options={options} value={filter} onChange={choose} />
@@ -61,6 +62,7 @@ export function ProjectShowcase() {
             ))}
           </AnimatePresence>
         </div>
+        <Casework />
       </div>
     </section>
   );

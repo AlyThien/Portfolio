@@ -12,6 +12,34 @@ const PROFILE = 'Listed on my GitHub profile. No public project yet.';
 
 export const skillGroups: SkillGroup[] = [
   {
+    name: 'Discovery and analysis',
+    skills: [
+      { name: 'User surveys', projects: ['lyra'] },
+      { name: 'Competitor review', projects: ['lyra'] },
+      { name: 'Personas and user journeys', projects: ['lyra'] },
+      { name: 'Stakeholder interviews', note: 'Gathered requirements for the Saigon Co.op proposal in my IT Infrastructure course.' },
+      { name: 'As-Is and To-Be analysis', note: 'Compared current and target systems in the Saigon Co.op proposal. Graded 9.5 out of 10.' },
+    ],
+  },
+  {
+    name: 'Requirements',
+    skills: [
+      { name: 'User stories', projects: ['lyra', 'haguchi-furniture'] },
+      { name: 'SRS and BRD', note: 'Wrote the complete SRS for a patient management system in my Software Analysis and Design course. Graded 9.0 out of 10.' },
+      { name: 'Use cases, activity diagrams, ERD', note: 'Modelled the full scope of the same patient management system.' },
+    ],
+  },
+  {
+    name: 'Product and delivery',
+    skills: [
+      { name: 'Prototyping in Figma', icon: siFigma.path, projects: ['lyra', 'danang-for-less'] },
+      { name: 'Backlog and sprint planning', note: 'Planned sprints and tracked the backlog in Jira for the patient management system.' },
+      { name: 'Cost-benefit and roadmaps', note: 'Part of the Saigon Co.op proposal: costs against benefits, then a rollout in phases.' },
+      { name: 'Team lead', projects: ['haguchi-furniture', 'deface-detector'] },
+      { name: 'Jira, Confluence and Trello', note: 'Jira for the patient management system, Trello for the furniture store team.' },
+    ],
+  },
+  {
     name: 'Programming languages',
     skills: [
       { name: 'Python', icon: siPython.path, projects: ['vimovieabsa', 'deface-detector'] },
@@ -58,15 +86,6 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    name: 'Business analysis',
-    skills: [
-      { name: 'Requirements (SRS, BRD)', note: 'Wrote the full SRS for a patient management system in my Software Analysis and Design course. Graded 9.0 out of 10.' },
-      { name: 'Use cases, activity diagrams, ERD', note: 'Modelled the full scope of the same patient management system.' },
-      { name: 'As-Is and To-Be analysis', note: 'Led an IT infrastructure proposal for Saigon Co.op as coursework, with cost-benefit analysis and a phased roadmap. Graded 9.5 out of 10.' },
-      { name: 'Jira, Confluence and Trello', note: 'Sprints and backlog for my course teams.' },
-    ],
-  },
-  {
     name: 'Databases',
     skills: [
       { name: 'SQL Server', projects: ['medical-web'] },
@@ -84,7 +103,6 @@ export const skillGroups: SkillGroup[] = [
   {
     name: 'Other technical skills',
     skills: [
-      { name: 'Figma', icon: siFigma.path, projects: ['danang-for-less'] },
       { name: 'Web scraping', projects: ['deface-detector'] },
       { name: 'Localisation', projects: ['danang-for-less', 'haguchi-furniture'] },
       { name: 'Raspberry Pi', icon: siRaspberrypi.path, note: PROFILE },
