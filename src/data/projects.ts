@@ -76,7 +76,7 @@ export const projects: Project[] = [
     limits:
       'The survey told us 66 of 80 people would use a phone, yet we designed for desktop first. The next version should start with mobile. Most answers came from students, and the prototype was never tested with real users.',
     stack: ['Google Forms', 'Figma', 'User research', 'Personas', 'User journeys'],
-    role: 'One of five team members. I ran the survey, analysed the answers and worked on the personas and user stories. I also designed the home page, the About page and the shared components, and edited the final report.',
+    role: 'One of five team members. I worked on the survey, the analysis, the personas and the user stories. I also designed the home page, the About page and the shared components, and edited the final report.',
     repo: `${github}/IE106_UIT_UserInterfaceDesign`,
     repoLabel: 'Report (Vietnamese)',
     gallery: [
